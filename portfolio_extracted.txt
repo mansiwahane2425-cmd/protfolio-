@@ -1,0 +1,175 @@
+join:`round`},child:[{tag:`polyline`,attr:{points:`16 18 22 12 16 6`},child:[]},
+{tag:`polyline`,attr:{points:`8 6 2 12 8 18`},child:[]}]})(e)}function O(e){return w({tag:`svg`,attr:{viewBox:`0 0 24 24`,fill:`none`,stroke:`currentColor`,strokeWidth:`2`,strokeLinecap:`round`,strokeLinejoin:`round`},child:[{tag:`line`,attr:{x1:`5`,y1:`12`,x2:`19`,y2:`12`},child:[]},
+{tag:`polyline`,attr:{points:`12 5 19 12 12 19`},child:[]}]})(e)}var he=o((e=>{var t=Symbol.for(`react.transitional.element`),n=Symbol.for(`react.fragment`);function r(e,n,r){var i=null;if(r!==void 0&&(i=``+r),n.key!==void 0&&(i=``+n.key),`key`in n)for(var a in r={},n)a!==`key`&&(r[a]=n[a]);else r=n;return n=r.ref,{$$typeof:t,type:e,key:i,ref:n===void 0?null:n,props:r}}e.Fragment=n,e.jsx=r,e.jsxs=r})),k=o(((e,t)=>{t.exports=he()}))(),ge=()=>{let[e,t]=(0,_.useState)(!1);return(0,_.useEffect)(()=>{let e=()=>{t(window.scrollY>50)};return window.addEventListener(`scroll`,e),()=>window.removeEventListener(`scroll`,e)},[]),(0,k.jsx)(`nav`,{
+className:`navbar ${e?`scrolled glass-panel`:``}`,
+children:(0,k.jsxs)(`div`,{
+className:`container nav-container`,
+children:[(0,k.jsx)(`a`,{href:`#`,
+className:`logo text-gradient`,
+children:`TK.`}),(0,k.jsxs)(`div`,{
+className:`nav-links`,
+children:[(0,k.jsx)(`a`,{href:`#about`,
+className:`nav-link`,
+children:`About`}),(0,k.jsx)(`a`,{href:`#skills`,
+className:`nav-link`,
+children:`Skills`}),(0,k.jsx)(`a`,{href:`#projects`,
+className:`nav-link`,
+children:`Projects`})]}),(0,k.jsxs)(`div`,{
+className:`social-links`,
+children:[(0,k.jsx)(`a`,{href:`https://github.com/kariyatanisha`,target:`_blank`,rel:`noreferrer`,
+className:`social-icon`,
+children:(0,k.jsx)(le,{size:20})}),(0,k.jsx)(`a`,{href:`https://www.linkedin.com/in/tanisha-kariya-362521260`,target:`_blank`,rel:`noreferrer`,
+className:`social-icon`,
+children:(0,k.jsx)(ce,{size:20})}),(0,k.jsxs)(`a`,{href:`#contact`,
+className:`btn-primary`,style:{padding:`0.5rem 1rem`,fontSize:`0.9rem`},
+children:[(0,k.jsx)(T,{size:16}),` Contact`]})]})]})})},_e=`/assets/enhanced-photo-DILrD_Zj.png`,ve=()=>(0,k.jsxs)(`section`,{
+className:`hero fade-in`,
+children:[(0,k.jsx)(`div`,{
+className:`hero-glow`}),(0,k.jsxs)(`div`,{
+className:`container hero-container`,
+children:[(0,k.jsxs)(`div`,{
+className:`hero-content`,
+children:[(0,k.jsx)(`div`,{
+className:`badge glass-panel`,
+children:`👋 Welcome to my portfolio`}),(0,k.jsxs)(`h1`,{
+className:`hero-title`,
+children:[`Hi, I'm `,(0,k.jsx)(`span`,{
+className:`text-gradient`,
+children:`Tanisha Kariya`})]}),(0,k.jsx)(`h2`,{
+className:`hero-subtitle`,
+children:`AI/ML Engineer & Full-Stack Developer`}),(0,k.jsx)(`p`,{
+className:`hero-description`,
+children:`I build intelligent, data-driven applications. Specializing in Python, PyTorch, React, and building scalable full-stack Machine Learning solutions.`}),(0,k.jsxs)(`div`,{
+className:`hero-buttons`,
+children:[(0,k.jsxs)(`a`,{href:`#projects`,
+className:`btn-primary`,
+children:[`View My Work `,(0,k.jsx)(O,{size:18})]}),(0,k.jsxs)(`a`,{href:`/resume.pdf`,target:`_blank`,rel:`noopener noreferrer`,
+className:`btn-secondary`,
+children:[`Resume `,(0,k.jsx)(fe,{size:18})]})]})]}),(0,k.jsx)(`div`,{
+className:`hero-visual animate-float`,
+children:(0,k.jsxs)(`div`,{
+className:`image-wrapper glass-panel`,
+children:[(0,k.jsx)(`div`,{
+className:`glow-behind`}),(0,k.jsx)(`img`,{src:_e,alt:`Tanisha Kariya`,
+className:`hero-photo`})]})})]})]}),ye=[{title:`Machine Learning & AI`,icon:(0,k.jsx)(me,{size:24,
+className:`skill-icon ml-icon`}),skills:[`PyTorch`,`Scikit-Learn`,`Computer Vision (ResNet)`,`NLP`,`Collaborative Filtering`,`Pandas & NumPy`]},
+{title:`Backend Development`,icon:(0,k.jsx)(pe,{size:24,
+className:`skill-icon backend-icon`}),skills:[`Python`,`Flask`,`REST APIs`,`SQL`,`Data Modeling`,`Gunicorn`]},
+{title:`Frontend Development`,icon:(0,k.jsx)(E,{size:24,
+className:`skill-icon frontend-icon`}),skills:[`React`,`Vite`,`JavaScript (ES6+)`,`CSS3`,`HTML5`,`Responsive Design`]},
+{title:`Tools & Deployment`,icon:(0,k.jsx)(D,{size:24,
+className:`skill-icon tools-icon`}),skills:[`Git & GitHub`,`Docker`,`Render`,`Vercel`,`Hugging Face Spaces`,`VS Code`]}],be=()=>(0,k.jsx)(`section`,{id:`skills`,
+className:`skills-section`,
+children:(0,k.jsxs)(`div`,{
+className:`container`,
+children:[(0,k.jsxs)(`h2`,{
+className:`section-title`,
+children:[`Technical `,(0,k.jsx)(`span`,{
+className:`text-gradient`,
+children:`Skills`})]}),(0,k.jsx)(`div`,{
+className:`skills-grid`,
+children:ye.map((e,t)=>(0,k.jsxs)(`div`,{
+className:`skill-card glass-panel`,
+children:[(0,k.jsxs)(`div`,{
+className:`skill-header`,
+children:[e.icon,(0,k.jsx)(`h3`,{
+className:`skill-title`,
+children:e.title})]}),(0,k.jsx)(`ul`,{
+className:`skill-list`,
+children:e.skills.map((e,t)=>(0,k.jsxs)(`li`,{
+className:`skill-item`,
+children:[(0,k.jsx)(`span`,{
+className:`skill-bullet`}),e]},t))})]},t))})]})}),xe=[{title:`PosterMatch: Hybrid Movie Recommender`,description:`A production-grade movie recommendation system blending ResNet50 visual embeddings (content-based) and SVD collaborative filtering. Deployed on Render & Vercel.`,tags:[`PyTorch`,`Flask`,`React`,`ResNet50`,`Machine Learning`],github:`https://github.com/`,live:`https://vercel.com/`,image:`https://images.unsplash.com/photo-1485846234645-a62644f84728?q=80&w=2059&auto=format&fit=crop`},
+{title:`Smart Resume Screening System`,description:`An automated ML system that parses resumes, extracts text using NLP, and categorizes them against job descriptions using Scikit-Learn Logistic Regression.`,tags:[`Python`,`Scikit-Learn`,`NLP`,`Flask`,`Vercel`],github:`https://github.com/`,live:`https://vercel.com/`,image:`https://images.unsplash.com/photo-1586281380349-632531db7ed4?q=80&w=2070&auto=format&fit=crop`}],Se=()=>(0,k.jsx)(`section`,{id:`projects`,
+className:`projects-section`,
+children:(0,k.jsxs)(`div`,{
+className:`container`,
+children:[(0,k.jsxs)(`h2`,{
+className:`section-title`,
+children:[`Featured `,(0,k.jsx)(`span`,{
+className:`text-gradient`,
+children:`Projects`})]}),(0,k.jsx)(`div`,{
+className:`projects-grid`,
+children:xe.map((e,t)=>(0,k.jsxs)(`div`,{
+className:`project-card glass-panel`,
+children:[(0,k.jsxs)(`div`,{
+className:`project-image-container`,
+children:[(0,k.jsx)(`img`,{src:e.image,alt:e.title,
+className:`project-image`}),(0,k.jsxs)(`div`,{
+className:`project-links`,
+children:[(0,k.jsx)(`a`,{href:e.github,target:`_blank`,rel:`noreferrer`,
+className:`glass-icon`,
+children:(0,k.jsx)(le,{size:20})}),(0,k.jsx)(`a`,{href:e.live,target:`_blank`,rel:`noreferrer`,
+className:`glass-icon`,
+children:(0,k.jsx)(de,{size:20})})]})]}),(0,k.jsxs)(`div`,{
+className:`project-content`,
+children:[(0,k.jsx)(`h3`,{
+className:`project-title`,
+children:e.title}),(0,k.jsx)(`p`,{
+className:`project-description`,
+children:e.description}),(0,k.jsx)(`div`,{
+className:`project-tags`,
+children:e.tags.map((e,t)=>(0,k.jsx)(`span`,{
+className:`project-tag`,
+children:e},t))})]})]},t))})]})}),Ce=()=>(0,k.jsx)(`section`,{id:`contact`,
+className:`contact-section`,
+children:(0,k.jsx)(`div`,{
+className:`container`,
+children:(0,k.jsxs)(`div`,{
+className:`contact-container glass-panel`,
+children:[(0,k.jsxs)(`div`,{
+className:`contact-info`,
+children:[(0,k.jsxs)(`h2`,{
+className:`section-title`,style:{textAlign:`left`,marginBottom:`1.5rem`},
+children:[`Let's `,(0,k.jsx)(`span`,{
+className:`text-gradient`,
+children:`Connect`})]}),(0,k.jsx)(`p`,{
+className:`contact-description`,
+children:`I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.`}),(0,k.jsxs)(`div`,{
+className:`contact-methods`,
+children:[(0,k.jsxs)(`div`,{
+className:`contact-method`,
+children:[(0,k.jsx)(`div`,{
+className:`contact-icon`,
+children:(0,k.jsx)(T,{size:24})}),(0,k.jsxs)(`div`,{
+children:[(0,k.jsx)(`h4`,{
+children:`Email`}),(0,k.jsx)(`p`,{
+children:(0,k.jsx)(`a`,{href:`mailto:kariatanisha8@gmail.com`,style:{color:`inherit`,textDecoration:`none`},
+children:`kariatanisha8@gmail.com`})})]})]}),(0,k.jsxs)(`div`,{
+className:`contact-method`,
+children:[(0,k.jsx)(`div`,{
+className:`contact-icon`,
+children:(0,k.jsx)(ue,{size:24})}),(0,k.jsxs)(`div`,{
+children:[(0,k.jsx)(`h4`,{
+children:`Location`}),(0,k.jsx)(`p`,{
+children:`Remote`})]})]})]}),(0,k.jsxs)(`div`,{
+className:`contact-socials`,
+children:[(0,k.jsxs)(`a`,{href:`https://github.com/kariyatanisha`,target:`_blank`,rel:`noreferrer`,
+className:`social-btn`,
+children:[(0,k.jsx)(le,{size:20}),` GitHub`]}),(0,k.jsxs)(`a`,{href:`https://www.linkedin.com/in/tanisha-kariya-362521260`,target:`_blank`,rel:`noreferrer`,
+className:`social-btn linkedin`,
+children:[(0,k.jsx)(ce,{size:20}),` LinkedIn`]})]})]}),(0,k.jsx)(`div`,{
+className:`contact-form-container`,
+children:(0,k.jsxs)(`form`,{
+className:`contact-form`,onSubmit:e=>e.preventDefault(),
+children:[(0,k.jsxs)(`div`,{
+className:`form-group`,
+children:[(0,k.jsx)(`label`,{
+children:`Name`}),(0,k.jsx)(`input`,{type:`text`,placeholder:`John Doe`,
+className:`form-input`})]}),(0,k.jsxs)(`div`,{
+className:`form-group`,
+children:[(0,k.jsx)(`label`,{
+children:`Email`}),(0,k.jsx)(`input`,{type:`email`,placeholder:`john@example.com`,
+className:`form-input`})]}),(0,k.jsxs)(`div`,{
+className:`form-group`,
+children:[(0,k.jsx)(`label`,{
+children:`Message`}),(0,k.jsx)(`textarea`,{rows:`4`,placeholder:`Tell me about your project...`,
+className:`form-input`})]}),(0,k.jsx)(`button`,{type:`submit`,
+className:`btn-primary`,style:{width:`100%`,justifyContent:`center`},
+children:`Send Message`})]})})]})})});function we(){return(0,k.jsxs)(k.Fragment,{
+children:[(0,k.jsx)(ge,{}),(0,k.jsxs)(`main`,{
+children:[(0,k.jsx)(ve,{}),(0,k.jsx)(be,{}),(0,k.jsx)(Se,{}),(0,k.jsx)(Ce,{})]}),(0,k.jsx)(`footer`,{style:{textAlign:`center`,padding:`2rem`,color:`var(--text-secondary)`,borderTop:`1px solid var(--glass-border)`},
+children:(0,k.jsx)(`p`,{
+children:`© 2026 Tanisha Kariya. Built with React & Vite.`})})]})}(0,v.createRoot)(document.getElementById(`root`)).render((0,k.jsx)(_.StrictMode,{
+children:(0,k.jsx)(we,{})}));
+

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional portfolio of Mansi Wahane, a Data Science Student and Machine Learning Developer.">
+  <meta name="keywords" content="Mansi Wahane, Portfolio, Data Science, ML Developer, AI, Python, Computer Vision, OpenCV">
+  <meta name="author" content="Mansi Wahane">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mansi Wahane | Data Science Student & ML Developer">
+  <meta property="og:description" content="B.Tech student specializing in Data Science. Passionate about building computer vision systems, predictive models, and intelligent web applications.">
+  <meta property="og:image" content="assets/avatar.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Mansi Wahane | Data Science Student & ML Developer">
+  <meta property="twitter:description" content="B.Tech student specializing in Data Science. Passionate about building computer vision systems, predictive models, and intelligent web applications.">
+
+  <title>Mansi Wahane | Data Science Student & ML Developer</title>
+  
+  <!-- Local Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo text-gradient">TK.</a>
+      
+      <!-- Nav Links (Desktop) -->
+      <div class="nav-links">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+
+      <!-- Social Links & Button (Desktop) -->
+      <div class="social-links">
+        <!-- Rendered dynamically by main.js -->
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="mobile-menu-toggle" aria-label="Toggle Navigation Menu">
+        <i data-lucide="menu" size="24"></i>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="about" class="hero fade-in">
+      <div class="hero-glow"></div>
+      <div class="container hero-container">
+        <!-- Text Info -->
+        <div class="hero-content">
+          <div class="badge glass-panel">👋 Welcome to my portfolio</div>
+          <h1 class="hero-title">Hi, I'm <span class="text-gradient">Tanisha Kariya</span></h1>
+          <h2 class="hero-subtitle">AI/ML Engineer & Full-Stack Developer</h2>
+          <p class="hero-description">
+            I build intelligent, data-driven applications. Specializing in Python, PyTorch, React, and building scalable full-stack Machine Learning solutions.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn-primary">View My Work <i data-lucide="arrow-right" size="18"></i></a>
+            <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" class="btn-secondary">Resume <i data-lucide="file-text" size="18"></i></a>
+          </div>
+        </div>
+
+        <!-- Floating Profile Image -->
+        <div class="hero-visual animate-float">
+          <div class="image-wrapper glass-panel">
+            <div class="glow-behind"></div>
+            <img src="assets/avatar.png" alt="Mansi Wahane" class="hero-photo">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="skills-section">
+      <div class="container">
+        <h2 class="section-title">Technical <span class="text-gradient">Skills</span></h2>
+        <div class="skills-grid">
+          <!-- Skill Cards Rendered dynamically by main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="projects-section">
+      <div class="container">
+        <h2 class="section-title">Featured <span class="text-gradient">Projects</span></h2>
+        <div class="projects-grid">
+          <!-- Project Cards Rendered dynamically by main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Connect Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="contact-container glass-panel">
+          
+          <!-- Contact Info -->
+          <div class="contact-info">
+            <h2 class="section-title" style="text-align: left; margin-bottom: 1.5rem;">Let's <span class="text-gradient">Connect</span></h2>
+            <p class="contact-description">
+              I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions. Feel free to reach out!
+            </p>
+            
+            <div class="contact-methods">
+              <!-- Email Card -->
+              <div class="contact-method">
+                <div class="contact-icon">
+                  <i data-lucide="mail" size="24"></i>
+                </div>
+                <div>
+                  <h4>Email</h4>
+                  <p><a href="mailto:kariatanisha8@gmail.com" style="color: inherit; text-decoration: none;">kariatanisha8@gmail.com</a></p>
+                </div>
+              </div>
+              
+              <!-- Location Card -->
+              <div class="contact-method">
+                <div class="contact-icon">
+                  <i data-lucide="map-pin" size="24"></i>
+                </div>
+                <div>
+                  <h4>Location</h4>
+                  <p>Remote</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Buttons -->
+            <div class="contact-socials">
+              <!-- Rendered dynamically by main.js -->
+            </div>
+          </div>
+
+          <!-- Contact Form Panel -->
+          <div class="contact-form-container">
+            <form id="contactForm" class="contact-form">
+              <div class="form-group">
+                <label for="formName">Name</label>
+                <input type="text" id="formName" placeholder="John Doe" class="form-input" required>
+              </div>
+              <div class="form-group">
+                <label for="formEmail">Email</label>
+                <input type="email" id="formEmail" placeholder="john@example.com" class="form-input" required>
+              </div>
+              <div class="form-group">
+                <label for="formMessage">Message</label>
+                <textarea id="formMessage" rows="4" placeholder="Tell me about your project..." class="form-input" required></textarea>
+              </div>
+              <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">Send Message</button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Success Notification Toast -->
+  <div id="successToast" class="toast">
+    <i data-lucide="check-circle" size="20"></i> Message Sent Successfully!
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Mansi Wahane. Built with premium HTML, CSS & JS.</p>
+    </div>
+  </footer>
+
+  <!-- Lucide Icon Pack CDN (Loaded before scripts to enable data-lucide processing) -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Portfolio Data configuration file -->
+  <script src="portfolio-data.js"></script>
+  
+  <!-- Core Controller JavaScript -->
+  <script src="main.js"></script>
+</body>
+</html>
